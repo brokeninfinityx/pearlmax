@@ -38,3 +38,4 @@ chmod +x pearlmax
 ```
 
 ## SHA256 Checksums
+420624bfd72a5f9e0cf8e84dbbf476f2d2522f357a32dd38cc8d3a3107ba3c00 pearlmax d8d09ac0c55d95aebe4bc92b7e1e61da03d3ac3140c6539e2d28d3e53acb7437 pearlmax-hiveos.tar.gz
