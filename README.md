@@ -48,6 +48,9 @@ Native SASS cubin kernels for **Blackwell (`sm_120a`), Ada (`sm_89`), Ampere (`s
 6. **Extra config arguments:** `--dialect auto --lock-mem-idle`
 7. **OC Tip:** Lock memory clock to `810 MHz` in HiveOS to save 20–40W with zero hashrate loss.
 
+<img width="2356" height="901" alt="pearl" src="https://github.com/user-attachments/assets/15394a8f-7967-4d3a-b636-99ced68a720f" />
+
+
 ## Standalone Linux CLI
 ```bash
 chmod +x pearlmax
