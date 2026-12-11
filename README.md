@@ -59,4 +59,7 @@ chmod +x pearlmax
 ```
 
 ## SHA256 Checksums
-420624bfd72a5f9e0cf8e84dbbf476f2d2522f357a32dd38cc8d3a3107ba3c00 pearlmax d8d09ac0c55d95aebe4bc92b7e1e61da03d3ac3140c6539e2d28d3e53acb7437 pearlmax-hiveos.tar.gz
+4c3c0ce5771962780c82f67dd13d3866fa446779dbf726d3318c9393f464b0af  pearlmax
+1b189f205fe253f12d96940109a0c77628fc2e8b1ae7882194b1eda3681b9b9d  pearlmax-hiveos.tar.gz
+3db2166ef7c29f064c8d109d5bd0cf6aaefd61a4c40ce841c33b9bc9c30d278e  pearlmax-windows-x64.zip
+838c2fb4dbaebc892b5ce9b05aef9c0a1dad7aa9e71b09b2515a6b1d537ec4fd  pearlmax.exe
